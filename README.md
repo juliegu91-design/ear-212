@@ -32,10 +32,9 @@ Ouvrir Google Colab : https://colab.research.google.com/
 Importer le notebook.
 Exécuter les cellules dans l'ordre.
 Architecture
-Analyse_Micro_Entreprises_IDF.ipynb : notebook principal contenant la collecte, le traitement, les analyses, les modèles prédictifs et les visualisations.
+Copie_de_Travail_IA.ipynb : notebook principal contenant la collecte, le traitement, les analyses, les modèles prédictifs et les visualisations.
 README.md : documentation du projet.
 requirements.txt : dépendances Python.
-captures_ecran/ : illustrations des résultats.
 Tests
 
 Les contrôles portent notamment sur :
