@@ -1,10 +1,9 @@
-pandas
-numpy
-requests
-scikit-learn
-plotly
-geopandas
-lifelines
-openpyxl
-matplotlib
-seaborn
+!pip install -q pandas numpy scikit-learn plotly requests tqdm
+
+import os
+import requests
+import pandas as pd
+import numpy as np
+import plotly.express as px
+import plotly.graph_objects as go
+from tqdm import tqdm
