@@ -1,22 +1,5 @@
-!pip install -q pandas numpy scikit-learn plotly requests tqdm
-
-import os
-import requests
 import pandas as pd
 import numpy as np
-import plotly.express as px
-import plotly.graph_objects as go
-from tqdm import tqdm
-
-import pandas as pd
-import numpy as np
+import folium
 import requests
-import time
-
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import OneHotEncoder
-from sklearn.compose import ColumnTransformer
-from sklearn.pipeline import Pipeline
-from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
-from sklearn.metrics import classification_report, roc_auc_score, accuracy_score
+import json
